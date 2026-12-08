@@ -337,7 +337,7 @@ button:focus::after {
 @media only screen and (min-width: 600px) and (max-width: 1024px) {
 	.tile-img {
 		margin-top: 0em;
-		max-height: 66vh
+		width: 50%
 	}
 }
 
