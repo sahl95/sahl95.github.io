@@ -143,6 +143,28 @@
 	margin-right: auto;
 }
 
+/* Landscape videos */
+.news_video video.landscape {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 66vh;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+/* Square videos */
+.news_video video.square {
+    display: block;
+    /* width: auto; */
+    max-width: 100%;
+    max-height: 45vh;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
 .research_img {
 	flex: 2;
 	display: flex;
@@ -337,7 +359,7 @@ button:focus::after {
 @media only screen and (min-width: 600px) and (max-width: 1024px) {
 	.tile-img {
 		margin-top: 0em;
-		width: 50%
+		/* width: 50% */
 	}
 }
 
