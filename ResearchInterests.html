@@ -18,12 +18,23 @@
     <link rel="shortcut icon" type="image/png" href="sahl_logo.png" />
 
     <!-- Google Tag Manager -->
-	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-	})(window,document,'script','dataLayer','GTM-KG34LW5S');</script>
-	<!-- End Google Tag Manager -->
+    <script>
+        (function(w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KG34LW5S');
+    </script>
+    <!-- End Google Tag Manager -->
 
     <noscript>
         <link rel="stylesheet" href="assets/css/noscript.css" />
@@ -33,10 +44,9 @@
 <body class="is-preload">
 
     <!-- Google Tag Manager (noscript) -->
-	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KG34LW5S"
-	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-	<!-- End Google Tag Manager (noscript) -->
-        
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KG34LW5S" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
     <div id="page-wrapper">
 
         <!-- Header -->
@@ -50,19 +60,71 @@
                 </header>
                 <section id="content">
                     <p>My research explores the evolution of protoplanetary discs during the earliest phase of its life when they are massive and self-gravitating. My interests are driven by the following topics:
-                    <ul>
-                        <li>The impact of the star-forming environment on the evolution of protoplanetary discs.</li>
-                        <li>Planet migration in self-gravitating discs.</li>
-                        <li>Impact of planet-disc interactions on the structure of protoplanetary discs.</li>
-                        <li>The dust dynamics in protoplanetary discs.</li>
-                        <li>Warped gravitationally unstable protoplanetary discs</li>
-                        <li>Connecting simulations with observed disc features.</li>
-                    </ul>
+                        <ul>
+                            <li>The impact of the star-forming environment on the evolution of protoplanetary discs.</li>
+                            <li>Planet migration in self-gravitating discs.</li>
+                            <li>Impact of planet-disc interactions on the structure of protoplanetary discs.</li>
+                            <li>The dust dynamics in protoplanetary discs.</li>
+                            <li>Warped gravitationally unstable protoplanetary discs</li>
+                            <li>Connecting simulations with observed disc features.</li>
+                        </ul>
                     </p>
 
                     <img src="PhantomLogo_transparent_S.gif" style="float: left; margin-right: 1em; width: 25%; height: auto; max-width: 100px;">
 
                     <p style="margin-bottom: 3.5em;">To answer these questions I use 3D SPH simulations (with <a href="https://phantomsph.github.io/">Phantom</a>) to explore the evolution of self-gravitating protoplanetary discs. See below for more information of my recent work.</p>
+
+                    <hr>
+
+                    <div class="news" style="display: flex; flex-direction: column; width: 100%;">
+                        <div class="news_text" style="width: 100%; flex: none;">
+                            <div style="font-size: 1.35em;">
+                                <div style="margin-bottom: 0em;">
+                                    17<sup>th</sup> November 2026
+                                </div>
+                                <div>
+                                    <a href="https://arxiv.org/abs/2611.22571">Planet Formation in a Warped Disc: Gravitational Instability and Misaligned Infall</a>
+                                </div>
+                            </div>
+                            <br>
+                            <p style="margin-bottom: 1em;">
+                                We perform three-dimensional smoothed particle hydrodynamics simulations to investigate the impact of misaligned infall on a gravitationally unstable protoplanetary disc. The interaction between the disc and the infalling gas does not occur uniformly across all radii. As infall impacts the outer disc first, the outer disc experiences stronger torques than the inner disc, resulting in a warped disc where the angular momentum vector of the disc varies with radius. 
+                            </p>
+                            <p style="margin-bottom: 1em;">The surrounding infalling gas reprocesses stellar irradiation and re-emits it back towards the disc, resulting in a warmer disc. The higher temperatures cause the disc to become more gravitationally stable resulting in weaker spiral arms. However, over time, infall also continuously increases the disc mass, gradually altering the local conditions and strengthening gravitational instabilities despite the azimuthally averaged Toomre Q indicating that the disc is stable against gravitational instability. Eventually, one of the spiral arms fragments, forming a giant planet by gravitational instability in a disc warped by misaligned infall.
+                            </p>
+                            <p style="margin-bottom: 1em;">
+                                Hence, the impact of infall on gravitational instability in general will vary depending on the infall and disc properties due to the balance between the stabilising and destabilising effects. We also find that infall alters the expected signatures of gravitationally unstable discs by introducing asymmetries in scattered-light, continuum, and molecular line emission.
+                            </p>
+                        </div>
+
+                        <div class="news_video" style="width: 100%; flex: none;">
+                            <div class="grid image-grid">
+                                <div class="grid-block">
+                                    <div class="tile">
+                                        <video width="100%" loop autoplay muted playsinline class="tile-img tile-img3" style="
+                        display: block;
+                        margin: 0 auto;
+                        border-radius: 10px;
+                        border: 2px solid white;
+                    ">
+                                            <source src="https://raw.githubusercontent.com/sahl95/Simulation_Videos/main/PlanetFormation_Warped_GI_Infall/Md0p15_Infall.mp4" />
+                                        </video>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-12-medium" style="margin-top: 1em;">
+                        <ul class="actions">
+                            <li style="margin-bottom: 0em; margin-left: auto; margin-right: auto; margin-top: 1em;">
+                                <a href="https://arxiv.org/abs/2611.22571" style="width: auto; padding: 0 3em;" class="
+                                button
+                                primary
+                              ">Read More</a>
+                            </li>
+                        </ul>
+                    </div>
 
                     <hr>
 
@@ -143,14 +205,14 @@
                             <br>
                             <p style="margin-bottom: 1em;">
                                 Irradiation from the central star controls the temperature structure in protoplanetary discs. Yet simulations of gravitational instability typically use models of stellar irradiation with varying complexity, or ignore it altogether, assuming heat generated by spiral shocks is balanced by cooling, leading to a self-regulated state. In this paper, we perform simulations of irradiated, gravitationally unstable protoplanetary discs using 3D hydrodynamics coupled with live Monte-Carlo radiative transfer.
-                              </p>
-                              <p style="margin-bottom: 1em;">
-                                We find that the resulting temperature profile is approximately constant in time, since the thermal effects of the star dominate. Hence, the disc cannot regulate gravitational instabilities by adjusting the temperatures in the disc. In a 0.1 Solar mass disc, the disc instead adjusts by angular momentum transport induced by the spiral arms, leading to steadily decreasing surface density, and hence quenching of the instability. 
-                                Thus, strong spiral arms caused by self-gravity would not persist for longer than ten thousand years in the absence of fresh infall, although weak spiral structures remain present over longer timescales. Using synthetic images at 1.3mm, we find that spirals formed in irradiated discs are challenging to detect. 
-                              </p>
-                              <p>
+                            </p>
+                            <p style="margin-bottom: 1em;">
+                                We find that the resulting temperature profile is approximately constant in time, since the thermal effects of the star dominate. Hence, the disc cannot regulate gravitational instabilities by adjusting the temperatures in the disc. In a 0.1 Solar mass disc, the disc instead adjusts by angular momentum transport induced by the spiral arms, leading to steadily decreasing surface density, and hence quenching of the instability.
+                                Thus, strong spiral arms caused by self-gravity would not persist for longer than ten thousand years in the absence of fresh infall, although weak spiral structures remain present over longer timescales. Using synthetic images at 1.3mm, we find that spirals formed in irradiated discs are challenging to detect.
+                            </p>
+                            <p>
                                 In higher mass discs, we find that fragmentation is likely because the dominant stellar irradiation overwhelms the stabilising influence of PdV work and shock heating in the spiral arms.
-                              </p>
+                            </p>
                         </div>
                         <div class="news_video">
                             <div class="grid image-grid">
@@ -203,7 +265,7 @@
                             <p style="margin-bottom: 1em;"> We carry out three dimensional smoothed particle hydrodynamics simulations to study the role of gravitational and drag forces on the concentration of large dust grains (St > 1) in the spiral arms of gravitationally unstable protoplanetary discs, and the resulting implications for planet formation.
                             </p>
                             <p style="margin-bottom: 1em;">
-                            We find that both drag and gravity play an important role in the evolution of large dust grains. If we include both, grains that would otherwise be partially decoupled will become well coupled and trace the spirals. For the dust grains most influenced by drag (with Stokes numbers near unity), the dust disc quickly becomes gravitationally unstable and rapidly forms clumps with masses between 0.15 - 6 Earth masses. A large fraction of clumps are below the threshold where runaway gas accretion can occur. However, if dust self-gravity is neglected, the dust is unable to form clumps, despite still becoming trapped in the gas spirals. When large dust grains are unable to feel either gas gravity or drag, the dust is unable to trace the gas spirals. Hence, full physics is needed to properly simulate dust in gravitationally unstable discs.
+                                We find that both drag and gravity play an important role in the evolution of large dust grains. If we include both, grains that would otherwise be partially decoupled will become well coupled and trace the spirals. For the dust grains most influenced by drag (with Stokes numbers near unity), the dust disc quickly becomes gravitationally unstable and rapidly forms clumps with masses between 0.15 - 6 Earth masses. A large fraction of clumps are below the threshold where runaway gas accretion can occur. However, if dust self-gravity is neglected, the dust is unable to form clumps, despite still becoming trapped in the gas spirals. When large dust grains are unable to feel either gas gravity or drag, the dust is unable to trace the gas spirals. Hence, full physics is needed to properly simulate dust in gravitationally unstable discs.
                             </p>
                             <p>
                                 Dust trapping of large grains in spiral arms of discs stable to gas fragmentation could explain planet formation in very young discs by a population of planetesimals formed due to the combined roles of drag and gravity in the earliest stages of a disc's evolution. Furthermore, it highlights that gravitationally unstable discs are not just important for forming gas giants quickly, it can also rapidly form Earth mass bodies.</p>
@@ -257,8 +319,9 @@
                             <br>
                             <br>
                             <p style="margin-bottom: 1em;">We carry out 3D smoothed particle hydrodynamics simulations to study the impact of planet-disc interactions on a gravitationally unstable protoplanetary disc. We find that the impact of a planet on the disc's evolution can be described by three scenarios. If the planet is sufficiently massive, the spiral wakes generated by the planet dominate the evolution of the disc and gravitational instabilities are completely suppressed. If the planet's mass is too small, then gravitational instabilities are unaffected. If the planet's mass lies between these extremes, gravitational instabilities are weakened.
-                            </p><p>
-                            We present mock Atacama Large Millimeter/submillimeter Array (ALMA) continuum observations showing that the observability of large-scale spiral structures is diminished or completely suppressed when the planet is massive enough to influence the disc's evolution. Our results show that massive discs that would be expected to be gravitationally unstable can appear axisymmetric in the presence of a planet. Thus, the absence of observed large-scale spiral structures alone is not enough to place upper limits on the disc's mass, which could have implications on observations of young Class I discs with rings and gaps. </p>
+                            </p>
+                            <p>
+                                We present mock Atacama Large Millimeter/submillimeter Array (ALMA) continuum observations showing that the observability of large-scale spiral structures is diminished or completely suppressed when the planet is massive enough to influence the disc's evolution. Our results show that massive discs that would be expected to be gravitationally unstable can appear axisymmetric in the presence of a planet. Thus, the absence of observed large-scale spiral structures alone is not enough to place upper limits on the disc's mass, which could have implications on observations of young Class I discs with rings and gaps. </p>
                         </div>
                         <div class="news_video">
                             <div class="grid image-grid">
@@ -442,12 +505,11 @@
             // Only run these after the header/nav is loaded
             $.getScript("assets/js/jquery.scrolly.min.js");
             $.getScript("assets/js/jquery.dropotron.min.js", function() {
-            // Once Dropotron is loaded, run the main site JS
-            $.getScript("assets/js/main.js");
+                // Once Dropotron is loaded, run the main site JS
+                $.getScript("assets/js/main.js");
             });
             // You can also load other scripts here in order
         });
-    
     </script>
 
 </body>
