@@ -339,6 +339,7 @@ button:focus::after {
 		margin-top: 0em;
 		width: auto;
 		max-height: 50vh;
+		max-width: 50%;
 	}
 }
 
